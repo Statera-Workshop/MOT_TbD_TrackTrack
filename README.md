@@ -1,3 +1,10 @@
+<!-- PAI-SG-LINKS:BEGIN -->
+## Project Links
+
+- [Project Portal](https://statera-workshop.github.io/#repo-mot_tbd_tracktrack)
+- [Statera Workshop Portal](https://statera-workshop.github.io/)
+<!-- PAI-SG-LINKS:END -->
+
 # MOT_TbD_TrackTrack
 
 **TrackTrack** - online multi-object tracking by detection on KITTI-MOTS: 25 detectors + the detections of FairMOT.
